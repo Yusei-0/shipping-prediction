@@ -1,0 +1,20 @@
+[project]
+name = "shipping"
+version = "0.1.0"
+description = "Analysis and prediction of e-commerce shipping delivery times"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "scipy>=1.15.3",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.6.7",
+]
