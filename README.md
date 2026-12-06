@@ -225,8 +225,8 @@ Empty directories are kept in version control with `.gitkeep` files until projec
 - [x] Correct the relationship between orders and customer addresses.
 - [x] Add additional features to the SQL extraction.
 - [x] Extract the dataset into CSV.
-- [ ] Validate the extracted dataset.
-- [ ] Perform exploratory data analysis.
+- [x] Validate the extracted dataset.
+- [x] Perform exploratory data analysis.
 - [ ] Investigate potential predictive features.
 - [ ] Engineer features for Linear Regression.
 - [ ] Split the dataset into training and testing sets (80/20).
