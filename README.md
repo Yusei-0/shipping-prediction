@@ -218,11 +218,13 @@ Empty directories are kept in version control with `.gitkeep` files until projec
 
 ## Current Progress
 
-- [x] Create the Python project using `uv`.
+- [x] Create the Python project using uv.
 - [x] Explore the source database schema.
 - [x] Identify the relevant database tables.
 - [x] Build the initial SQL extraction query.
 - [x] Correct the relationship between orders and customer addresses.
+- [x] Add additional features to the SQL extraction.
+- [x] Extract the dataset into CSV.
 - [ ] Validate the extracted dataset.
 - [ ] Perform exploratory data analysis.
 - [ ] Investigate potential predictive features.
