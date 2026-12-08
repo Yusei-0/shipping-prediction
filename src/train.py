@@ -7,6 +7,9 @@ from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder
 from sklearn.linear_model import LinearRegression
 
+import joblib
+from pathlib import Path
+
 
 def main():
     # Loading training and testing datasets
@@ -69,11 +72,26 @@ def main():
     print(f"Model coefficients: {model.coef_}")
     print(f"Model intercept: {model.intercept_}")
 
+
+    # Displaying feature names and their corresponding coefficients
     feature_names = preprocessor.get_feature_names_out()
 
     for name, coef in zip(feature_names, model.coef_):
         print(f"Feature: {name}, Coefficient: {coef:.6f}")
 
+    # Exporting the model and preprocessor
+    Path("models").mkdir(exist_ok=True)
+
+    joblib.dump(
+        {
+            "preprocessor": preprocessor,
+            "model": model
+        },
+        "models/shipping_model.joblib")
+
+    print("Model exported successfully.")
+
+    # Making predictions on the test set
     predictions = model.predict(X_test_processed)
 
     for real, predicted in zip(y_test.head(10), predictions[:10]):
