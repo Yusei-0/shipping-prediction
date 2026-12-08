@@ -346,11 +346,7 @@ shipping-prediction/
 │
 ├── analysis/
 │   └── eda/
-│       ├── 01_target_analysis.py
-│       ├── 02_numerical_features.py
-│       ├── 03_categorical_features.py
-│       ├── 04_temporal_analysis.py
-│       └── 05_feature_relationships.py
+│       
 │
 ├── reports/
 │   └── eda/
