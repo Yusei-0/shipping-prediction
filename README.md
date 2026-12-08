@@ -227,7 +227,7 @@ Empty directories are kept in version control with `.gitkeep` files until projec
 - [x] Extract the dataset into CSV.
 - [x] Validate the extracted dataset.
 - [x] Perform exploratory data analysis.
-- [ ] Investigate potential predictive features.
+- [x] Investigate potential predictive features.
 - [ ] Engineer features for Linear Regression.
 - [ ] Split the dataset into training and testing sets (80/20).
 - [ ] Build the first Linear Regression model.
