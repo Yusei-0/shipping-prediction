@@ -82,6 +82,15 @@ def main():
                 "Order creation date contains missing values."
             )
 
+        carriers = sorted(data['carrier'].unique())
+
+        carrier_mapping = {
+            carrier: index
+            for index, carrier in enumerate(carriers, start=1)
+        }
+
+        data['carrier'] = data['carrier'].map(carrier_mapping)
+
         # Sort chronologically
         data = data.sort_values(
             by=DatasetColumn.ORDER_CREATION_DATE
