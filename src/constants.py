@@ -23,7 +23,6 @@ FEATURES = [
     Feature.ORDERS_LAST_7_DAYS,
     Feature.ORDERS_LAST_30_DAYS,
     Feature.CARRIER,
-    Feature.ZIP_CODE
 ]
 
 TARGET = Target.TOTAL_DELIVERY_HOURS
